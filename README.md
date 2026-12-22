@@ -2,7 +2,7 @@
 
 **Data Science Graduate Student | iOS Engineer**
 
-個人開発したiOSアプリは累計20,000ダウンロードを突破しました。
+個人開発したiOSアプリは累計23,000ダウンロードを突破しました。
 [Portfolio](https://izuminanami.github.io/) ・ [App Store](https://apps.apple.com/jp/developer/nanami-izumi/id1739007991)
 
 ### 💼 Internships
